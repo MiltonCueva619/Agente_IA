@@ -1,0 +1,34 @@
+jugadores:
+  Juan Román Riquelme: "Riquelme fue un talentoso mediocampista argentino, ídolo de Boca Juniors, ganó todo con Boca."
+  Maradona: "Maradona es considerado uno de los mejores jugadores de la historia, hizo el gol del siglo en un mundial a Inglaterra."
+  Pelé: "Pelé es uno de los futbolistas más legendarios, tricampeón del mundo. Además, ganó un mundial con 17 años."
+  Lionel Messi: "Messi es considerado el mejor jugador de la historia, por su talento increíble y todos los logros personales y con su equipo."
+  Cristiano Ronaldo: "Cristiano Ronaldo es uno de los goleadores más importantes de la historia. Se caracterizó por ser decisivo en instancias importantes y tiene múltiples récords a nivel personal y con sus clubes."
+
+alias_jugadores:
+  Riquelme: "Juan Román Riquelme"
+  Diego Maradona: "Maradona"
+  CR7: "Cristiano Ronaldo"
+  Messi: "Lionel Messi"
+
+equipos:
+  Barcelona: "El FC Barcelona es uno de los clubes más exitosos del mundo."
+  Real Madrid: "El Real Madrid tiene la mayor cantidad de Champions League. Para muchos es el equipo más grande del mundo."
+  Manchester United: "El Manchester United es uno de los clubes más grandes de Inglaterra y del mundo, respetado por todos."
+  Boca Juniors: "Boca Juniors es uno de los clubes más importantes de Argentina."
+  PSG: "El Paris Saint-Germain domina la liga francesa y ha tenido grandes estrellas. El ecuatoriano William Pacho juega en este equipo."
+  Arsenal: "El Arsenal es un club histórico del fútbol inglés, recordado por ganar la Premier League invicto."
+  Liga de Quito: "LDU Quito es el primer club ecuatoriano en ganar la Copa Libertadores en 2008."
+  Independiente del Valle: "IDV destaca por su cantera y por ganar muchos torneos a nivel nacional e internacional."
+
+mundiales:
+  "2010": "España ganó el Mundial 2010 en Sudáfrica. Fue el primer y hasta ahora único mundial en el continente africano."
+  "1998": "Francia ganó el Mundial 1998. Zinedine Zidane hizo un doblete en la final."
+  "2014": "Alemania ganó el Mundial 2014 tras vencer a Argentina con un gol en los últimos minutos de la prórroga. Se recuerda la goleada 7-1 de Alemania a Brasil."
+  "2006": "Italia ganó el Mundial 2006 por penales a Francia."
+
+partidos_historicos:
+  Uruguay vs Ghana 2010: "Partido dramático de alta intensidad recordado por la mano de Luis Suárez para salvar un gol en la línea, el jugador ghanés falló el penal y terminaron en empate. En penales Uruguay clasificó a semis con un gol de Abreu."
+  Brasil vs Alemania 2014: "Brasil 1 - 7 Alemania, semifinales del Mundial 2014. El local fue humillado por Alemania."
+  Final 1986: "Argentina venció a Alemania 3-2 con una actuación legendaria de Maradona."
+  Clasico 2011: "Barcelona goleó 5-0 al Real Madrid en uno de los clásicos más famosos."

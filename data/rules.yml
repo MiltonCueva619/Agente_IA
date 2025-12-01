@@ -1,0 +1,13 @@
+version: "3.1"
+
+rules:
+
+- rule: saludar
+  steps:
+    - intent: saludo
+    - action: utter_saludo
+
+- rule: despedir
+  steps:
+    - intent: despedida
+    - action: utter_despedida

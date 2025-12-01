@@ -1,0 +1,54 @@
+version: "3.1"
+
+nlu:
+
+- intent: saludo
+  examples: |
+    - hola
+    - qué tal
+    - buenas
+    - hola bot
+    - hey
+
+- intent: despedida
+  examples: |
+    - adiós
+    - hasta luego
+    - chao
+    - nos vemos
+
+- intent: info_jugador
+  examples: |
+    - háblame de [Juan Román Riquelme](jugador)
+    - información de [Riquelme](jugador)
+    - quién es [Maradona](jugador)
+    - hablame de [Diego Maradona](jugador)
+    - información de [Pelé](jugador)
+    - estadísticas de [Pelé](jugador)
+    - cuéntame sobre [Lionel Messi](jugador)
+    - quién es [Cristiano Ronaldo](jugador)
+
+- intent: info_equipo
+  examples: |
+    - información del [Barcelona](equipo)
+    - datos del [Real Madrid](equipo)
+    - historia del [Manchester United](equipo)
+    - cuántas copas tiene [Boca Juniors](equipo)
+    - información del [PSG](equipo)
+    - historia del [Arsenal](equipo)
+    - datos de [Liga de Quito](equipo)
+    - información de [Independiente del Valle](equipo)
+
+- intent: info_mundial
+  examples: |
+    - quién ganó el mundial de [2010](anio)
+    - campeón del mundo en [1998](anio)
+    - final del mundial [2014](anio)
+    - resultados del mundial [2006](anio)
+
+- intent: partido_historico
+  examples: |
+    - cuéntame del partido entre [Brasil](equipo) y [Alemania](equipo) en 2014
+    - qué pasó en la final del mundial 1986
+    - cómo quedó el clásico Real Madrid vs Barcelona del 2011
+    - cuéntame del Uruguay vs Ghana cuartos de final mundial Sudáfrica [2010](anio)

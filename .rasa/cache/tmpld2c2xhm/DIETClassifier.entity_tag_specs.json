@@ -1,0 +1,36 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-anio",
+      "2": "I-anio",
+      "3": "L-anio",
+      "4": "U-anio",
+      "5": "B-equipo",
+      "6": "I-equipo",
+      "7": "L-equipo",
+      "8": "U-equipo",
+      "9": "B-jugador",
+      "10": "I-jugador",
+      "11": "L-jugador",
+      "12": "U-jugador",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-anio": 1,
+      "I-anio": 2,
+      "L-anio": 3,
+      "U-anio": 4,
+      "B-equipo": 5,
+      "I-equipo": 6,
+      "L-equipo": 7,
+      "U-equipo": 8,
+      "B-jugador": 9,
+      "I-jugador": 10,
+      "L-jugador": 11,
+      "U-jugador": 12,
+      "O": 0
+    },
+    "num_tags": 13
+  }
+]

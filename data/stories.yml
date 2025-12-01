@@ -1,0 +1,33 @@
+version: "3.1"
+
+stories:
+
+- story: consulta jugador
+  steps:
+    - intent: info_jugador
+    - action: action_info_jugador
+
+- story: consulta equipo
+  steps:
+    - intent: info_equipo
+    - action: action_info_equipo
+
+- story: consulta mundial
+  steps:
+    - intent: info_mundial
+    - action: action_info_mundial
+
+- story: partido historico
+  steps:
+    - intent: partido_historico
+    - action: action_partido_historico
+
+- story: saludo basico
+  steps:
+    - intent: saludo
+    - action: utter_saludo
+
+- story: despedida basica
+  steps:
+    - intent: despedida
+    - action: utter_despedida

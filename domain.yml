@@ -1,0 +1,71 @@
+version: "3.1"
+
+intents:
+  - saludo
+  - despedida
+  - info_jugador
+  - info_equipo
+  - info_mundial
+  - partido_historico
+
+entities:
+  - jugador
+  - equipo
+  - anio
+
+slots:
+  jugador:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: jugador
+
+  equipo:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: equipo
+
+  anio:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: anio
+
+responses:
+
+  utter_saludo:
+    - text: "¡Hola! ¿En qué puedo ayudarte sobre fútbol?"
+
+  utter_despedida:
+    - text: "¡Hasta luego! Si necesitas más información de fútbol, estaré aquí."
+
+  utter_info_jugador:
+    - text: >
+        Aquí tienes información sobre {jugador}. 
+        {jugador} es considerado uno de los mejores futbolistas de la historia.
+
+  utter_info_equipo:
+    - text: >
+        Aquí tienes información sobre el equipo {equipo}. 
+        ¿Quieres saber títulos, jugadores famosos o historia?
+
+  utter_info_mundial:
+    - text: >
+        El Mundial del {anio} fue uno de los torneos más importantes. ¿Quieres saber más detalles?
+
+  utter_partido_historico:
+    - text: >
+        Aquí tienes información sobre el partido histórico: {partido}.
+
+actions:
+  - utter_saludo
+  - utter_despedida
+  - utter_info_jugador
+  - utter_info_equipo
+  - utter_info_mundial
+  - utter_partido_historico
+  - action_info_jugador
+  - action_info_equipo
+  - action_info_mundial
+  - action_partido_historico
